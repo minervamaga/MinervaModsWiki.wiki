@@ -1,4 +1,4 @@
-This page details the required items and rewards for the "regular" option.
+This page details the required items and rewards for the "regular" option in Minerva's Harder Community Center Bundles.
 
 ## Navigation
 

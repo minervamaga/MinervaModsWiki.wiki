@@ -1,4 +1,4 @@
-This page details the required items and rewards for the "easy" option.
+This page details the required items and rewards for the "easy" option in Minerva's Harder Community Center Bundles.
 
 ## Navigation
 

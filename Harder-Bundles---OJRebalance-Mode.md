@@ -1,4 +1,4 @@
-This page details the required items and rewards for the "OJRebalance" option.
+This page details the required items and rewards for the "OJRebalance" option in Minerva's Harder Community Center Bundles.
 
 ## Navigation
 

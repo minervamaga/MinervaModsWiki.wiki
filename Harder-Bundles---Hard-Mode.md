@@ -1,4 +1,4 @@
-This page details the required items and rewards for the "hard" option.
+This page details the required items and rewards for the "hard" option in Minerva's Harder Community Center Bundles.
 
 ## Navigation
 

@@ -9,7 +9,7 @@ Welcome to the wiki for Minerva's Stardew Valley Mods! Here you will find any gu
 
 ### Diverse Stardew Valley
 
-This mod retains its original page [here](https://github.com/minervamaga/SVO-for-DSV/wiki)!
+This mod retains its original page [here](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki)!
 
 ### Harder Community Center Bundles
 
